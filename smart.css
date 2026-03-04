@@ -1,0 +1,136 @@
+body {
+    background-color: #222; 
+    margin: 40px 0; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center; 
+}
+
+.contenedor {
+    background-color: white;
+    width: 70%; 
+    border-radius: 15px; 
+    padding: 20px; 
+    text-align: center;
+}
+
+.contenedor img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.imagen-principal-contenedor {
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.imagen-principal {
+    width: 80%;
+    max-width: 720px;
+    height: auto;
+    max-height: 380px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 12px auto;
+    border-radius: 10px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.info h1 {
+    font-size: 28px;
+    margin: 15px 0 10px 0;
+}
+
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.title-row h1 {
+    margin: 0;
+}
+
+.title-row .title-link img {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .title-row .title-link img {
+        width: 72px;
+    }
+}
+
+.info h2 {
+    font-size: 18px;
+    color: rgb(219, 90, 16);
+    margin-bottom: 10px;
+}
+
+.info p {
+    font-size: 14px;
+}
+
+.actores h2 {
+    margin-top: 20px;
+}
+
+.lista-actores {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.actor img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; 
+}
+
+.actor p {
+    margin-top: 5px;
+}
+
+.actor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 140px;
+}
+
+.actor img {
+    object-fit: cover;
+    display: block;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+}
+
+@media (max-width: 600px) {
+    .lista-actores {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .actor {
+        margin-bottom: 12px;
+    }
+
+    .actor img {
+        width: 64px;
+        height: 64px;
+    }
+}
